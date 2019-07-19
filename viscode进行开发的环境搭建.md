@@ -18,3 +18,7 @@ https://trailhead.salesforce.com/content/learn/trails/sfdx_get_started
 
 - google 插件安装
 > https://chrome.google.com/webstore/detail/salesforce-lightning-insp/pcpmcffcomlcjgpcheokdfcjipanjdpc
+
+
+ - 创建自己的mydomain
+ ltttrailheadplay6-dev-ed.my.salesforce.com

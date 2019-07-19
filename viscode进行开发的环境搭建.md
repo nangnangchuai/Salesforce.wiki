@@ -21,4 +21,7 @@ https://trailhead.salesforce.com/content/learn/trails/sfdx_get_started
 
 
  - 创建自己的mydomain
- ltttrailheadplay6-dev-ed.my.salesforce.com
+ > https://ltttrailheadplay6-dev-ed.my.salesforce.com
+ 用户名：tingtingliustudy@126.com
+ 密码Qazwsx321
+ token；5J8taxnywR2B40aXvzPv09Xc

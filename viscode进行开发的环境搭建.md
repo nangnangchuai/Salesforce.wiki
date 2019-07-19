@@ -2,5 +2,10 @@
 https://trailhead.salesforce.com/content/learn/trails/sfdx_get_started
 - 安装顺序按照说明顺序进行
 - 需要下载jdk1.8
+  > 环境的配置https://forcedotcom.github.io/salesforcedx-vscode/articles/getting-started/java-setup
+  > https://jingyan.baidu.com/article/db55b609fa946e4ba20a2f56.html
+   
 - salesforce cli
+  > 下载链接：
+  > https://sfdc.co/sfdx_cli_win64
 - viscode (需要下载salesforce extension Pack)

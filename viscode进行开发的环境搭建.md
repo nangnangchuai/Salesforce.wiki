@@ -4,6 +4,7 @@ https://trailhead.salesforce.com/content/learn/trails/sfdx_get_started
 - 需要下载jdk1.8
   > 环境的配置https://forcedotcom.github.io/salesforcedx-vscode/articles/getting-started/java-setup
   > https://jingyan.baidu.com/article/db55b609fa946e4ba20a2f56.html
+  > https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
    
 - salesforce cli
   > 下载链接：

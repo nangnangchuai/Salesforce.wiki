@@ -11,5 +11,10 @@ https://trailhead.salesforce.com/content/learn/trails/sfdx_get_started
   > https://sfdc.co/sfdx_cli_win64
 - viscode (需要下载salesforce extension Pack)
 
+> 链接环境的时候：用户名输入tingtingliustudy@cunning-badger-d5gtrh.com
+> 密码Qazwsx321!
+
+
+
 - google 插件安装
 > https://chrome.google.com/webstore/detail/salesforce-lightning-insp/pcpmcffcomlcjgpcheokdfcjipanjdpc

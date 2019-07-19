@@ -10,3 +10,6 @@ https://trailhead.salesforce.com/content/learn/trails/sfdx_get_started
   > 下载链接：
   > https://sfdc.co/sfdx_cli_win64
 - viscode (需要下载salesforce extension Pack)
+
+- google 插件安装
+> https://chrome.google.com/webstore/detail/salesforce-lightning-insp/pcpmcffcomlcjgpcheokdfcjipanjdpc

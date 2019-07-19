@@ -25,3 +25,7 @@ https://trailhead.salesforce.com/content/learn/trails/sfdx_get_started
  用户名：tingtingliustudy@126.com
  密码Qazwsx321
  token；5J8taxnywR2B40aXvzPv09Xc
+
+- 创建aura component 
+https://trailhead.salesforce.com/content/learn/modules/lex_dev_lc_vf_fundamentals/lex_dev_lc_vf_fundamentals_process
+http://sfdcmonkey.com/2017/04/28/lesson-3-create-lightning-component/

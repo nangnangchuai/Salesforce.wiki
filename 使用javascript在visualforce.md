@@ -4,3 +4,6 @@ https://app.pluralsight.com/player?name=javascript-in-salesforce-getting-started
 http://speakingjs.com/es5/ch01.html
 - lighting 开发
 https://developer.salesforce.com/docs/atlas.en-us.220.0.lightning.meta/lightning/inspector_intro.htm
+
+- 下载地址
+http://www.java1234.com/a/javabook/webbase/2018/0603/11292.html

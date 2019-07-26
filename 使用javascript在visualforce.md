@@ -9,3 +9,5 @@ https://developer.salesforce.com/docs/atlas.en-us.220.0.lightning.meta/lightning
 http://www.java1234.com/a/javabook/webbase/2018/0603/11292.html
 - javascript在线阅读
 https://www.kancloud.cn/chandler/speaking_javascript/361142
+- javascript资源梳理大纲
+https://www.jianshu.com/p/340380a93ffe
